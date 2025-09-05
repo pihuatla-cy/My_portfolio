@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papiha Atla Portfolio</title>
+  <style>
+    /* Body and general */
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #1f1c2c, #928dab);
+      color: #fff;
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 30px 40px;
+      background: linear-gradient(135deg, #2c3e50, #4ca1af);
+      flex-wrap: wrap;
+      text-align: left;
+    }
+
+    .header-text h1 {
+      font-size: 32px;
+      margin: 0 0 10px 0;
+      color: #fff;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      color: #fff;
+      margin: 0;
+      font-weight: 500;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+      box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.4);
+    }
+
+    /* Navbar */
+    nav {
+      background: #111;
+      padding: 12px 0;
+      text-align: center;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav ul li a:hover, nav ul li a.active {
+      color: #ff6f61;
+    }
+
+    /* Sections */
+    section {
+      padding: 50px 20px;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto 40px auto;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    section:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+    }
+
+    section h1 {
+      font-size: 28px;
+      margin-bottom: 20px;
+      color: #fff;
+    }
+
+    section p {
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.7;
+      color: #fff;
+    }
+
+    /* Projects */
+    .project { margin-bottom: 40px; }
+    .project h2 { font-size: 24px; margin-bottom: 15px; color: #fff; text-align:center; }
+    .project p { max-width: 700px; margin: 0 auto 20px auto; line-height: 1.6; color: #fff; text-align:center; }
+
+    .project-images {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .project-img, .achievement img {
+      width: 250px;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid rgba(255, 255, 255, 0.2);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+      transition: transform 0.3s ease, box-shadow 0.3s ease, border 0.3s ease;
+    }
+
+    .project-img:hover, .achievement img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+      border: 2px solid #ff6f61;
+    }
+
+    /* Achievements & Experience */
+    .experience-item { margin-bottom: 30px; }
+    .experience-item p, .experience-item ul { color:#fff; }
+    .experience-item h2 { text-align:center; color:#fff; }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #111;
+      color: #fff;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header { flex-direction: column; text-align: center; padding: 30px 20px; }
+      header img { margin-top: 15px; }
+      section { margin: 20px; }
+      .project-img, .achievement img { width: 90%; height: auto; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="header-text">
+      <h1>Hi, I’m Papiha</h1>
+      <p class="subtitle">Turning Ideas Into Reality</p>
+    </div>
+    <img src="Images/36.jpeg" alt="Papiha Atla">
+  </header>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#about" class="active">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#positions">Positions</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- About Section -->
+  <section id="about">
+    <h1>About Me</h1>
+    <p>
+      Hi, I’m Papiha Atla. This portfolio showcases my academic journey, projects, and achievements. For me, every project is not just about solving a problem but also about managing time, resources, and teamwork effectively. Through leadership roles, club activities, and collaborative projects, I’ve developed strong management skills—balancing responsibilities, planning strategically, and ensuring successful outcomes. Here, you’ll find a blend of my technical growth and management experiences that shape who I am today.
+    </p>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h1>Experience</h1>
+    <div class="experience-item">
+      <h2>Vocational Training – Bhilai Steel Plant</h2>
+      <p><strong>July 2023 – Aug 2023</strong></p>
+      <ul style="text-align:left; max-width:700px; margin:10px auto; line-height:1.6;">
+        <li>Hands-on experience with Blast Furnace operations, including the MARS-1 system at Plali Mills.</li>
+        <li>Exposure to mechanical systems in ironmaking, material handling, and plate rolling operations.</li>
+        <li>Completed safety and orientation sessions at HRD Centre.</li>
+        <li>Gained insight into large-scale industrial plant operations.</li>
+      </ul>
+        <div class="project-images">
+        <img src="Images/voc.jpeg" alt="Certificate" class="project-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h1>Projects</h1>
+
+    <div class="project">
+      <h2>Wind Speed Analysis and Power Prediction for Ambazari</h2>
+      <p>This project analyzes wind conditions in Ambazari to forecast wind speeds and assess energy potential. Effects of turbine design and environmental factors on power generation are studied, using ML models like FB Prophet, ARIMA, Bi-LSTM, and Echo State Network for predictions.</p>
+      <div class="project-images">
+        <img src="Images/wind1.jpeg" alt="Wind Speed Graph" class="project-img">
+        <img src="Images/wind2.jpeg" alt="Power Prediction Graph" class="project-img">
+      </div>
+    </div>
+
+    <div class="project">
+      <h2>Suspension System of RC Car</h2>
+      <p>Design of a robust and efficient suspension system for an RC car ensuring smooth operation and balance over rough terrains.</p>
+      <div class="project-images">
+        <img src="Images/image1.png" alt="RC Car Suspension" class="project-img">
+      </div>
+    </div>
+
+    <div class="project">
+      <h2>Simulation of Quadcopter UAV</h2>
+      <p>Simulation of a quadcopter UAV for obstacle avoidance and wind-based path analysis using MATLAB & Simulink.</p>
+      <div class="project-images">
+        <img src="Images/uav.jpg" alt="UAV Simulation" class="project-img">
+        <img src="Images/uav2.jpg" alt="UAV Simulation" class="project-img">
+      </div>
+    </div>
+  </section>
+
+  <!-- Positions of Responsibility Section -->
+  <section id="positions">
+    <h1>Positions of Responsibility & Extracurricular Activities</h1>
+    <ul style="text-align:left; max-width:700px; margin:0 auto; line-height:1.8;">
+      <li>Held the role of Sports Secretary during the second year of academic study, demonstrating leadership and organizational skills in managing sports activities.</li>
+      <li>Actively participated as a member of the Ashlesha Club, contributing to club initiatives and activities.</li>
+      <li>Organized events for the Axis Technical Fest, coordinating logistics and ensuring smooth execution of technical activities.</li>
+      <li>Achieved Bronze Medal in Kho Kho at the INTER-NIT level, showcasing athletic skills and competitive spirit.</li>
+      <li>Selected as a finalist in Codeutsava 5.0, the largest coding fest of Central India, demonstrating problem-solving and coding expertise.</li>
+    </ul>
+     <div class="project-images">
+        <img src="Images/cert 2.jpeg" alt="UAV Simulation" class="project-img">
+        <img src="Images/cert1.jpeg" alt="UAV Simulation" class="project-img">
+      </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h1>Contact</h1>
+    <p>Email: <a href="mailto:pihuatla@gmail.com">pihuatla@gmail.com</a> | LinkedIn: <a href="https://www.linkedin.com/in/pihu-atla" target="_blank">pihu-atla</a></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Papiha Atla</p>
+  </footer>
+
+</body>
+</html>
+
